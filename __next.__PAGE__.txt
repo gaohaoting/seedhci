@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[61307,["/seedhci/_next/static/chunks/11naolcref8q2.js","/seedhci/_next/static/chunks/0d3~bs0bax-b_.js"],"SeedExperience"]
+3:I[75331,["/seedhci/_next/static/chunks/11naolcref8q2.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","script","script-0",{"src":"/seedhci/_next/static/chunks/0d3~bs0bax-b_.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"IYqwRBrfBZI87QFeMeESv"}
+5:null
